@@ -1,0 +1,17 @@
+{
+  "name": "pagamento",
+  "version": "1.0.0",
+  "description": "Serviço de pagamento",
+  "main": "src/ServicoDePagamento.js",
+  "scripts": {
+    "test": "mocha test/**/*.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "mocha": "^11.3.0",
+    "mochawesome": "^1.5.5"
+  }
+}
